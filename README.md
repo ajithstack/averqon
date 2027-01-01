@@ -1,8 +1,9 @@
-# ForgeLine — Industrial Digital Solutions Website
+# Averqon — Industrial Digital Solutions Website
 
 A responsive React + TypeScript + Vite landing page for an industrial digital solutions company.
 
 ## Included sections
+
 - Hero and company introduction
 - Industrial software, IoT, AI, robotics, embedded engineering and integration services
 - Delivery approach
